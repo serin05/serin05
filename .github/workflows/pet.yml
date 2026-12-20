@@ -1,0 +1,21 @@
+name: Update YourTomo Pixel Cat
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pet:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: knowprasad/YourTomo@v1.3.0
+        with:
+          username: serin05
+          display-name: Serin
+          timezone-offset-minutes: "480"
+          watched-repos: "ai-rag-chat,ai-chat-studio"
